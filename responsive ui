@@ -1,0 +1,27 @@
+Container(
+  height: 200,
+  width: 200,
+  color: Colors.red,
+)
+height: 200 → উচ্চতা ২০০ Logical Pixels।
+width: 200 → প্রস্থ ২০০ Logical Pixels।
+
+
+Container(
+  height: 180.h,
+  width: 180.w,
+  color: Colors.green,
+)
+- .h = Responsive Height
+- .w = Responsive Width
+এগুলো ডিভাইসের স্ক্রিনের সাইজ অনুযায়ী মাপ Adjust করে।
+
+
+Container(
+  height: 0.2.sh,
+  width: 0.2.sw,
+  color: Colors.blue,
+)
+0.2.sh → পুরো Screen Height-এর ২০%।
+0.2.sw → পুরো Screen Width-এর ২০%।
+
